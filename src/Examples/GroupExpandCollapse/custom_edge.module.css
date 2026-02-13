@@ -1,0 +1,75 @@
+.process_wrapper {
+  position: relative;
+  background: #e6f1fc;
+  padding: 6px;
+  border-radius: 8px;
+  width: 60px;
+  height: 60px;
+  margin-left: 8px;
+  border: 1px solid #002d58;
+  font-size: 32px;
+  font-weight: 500;
+  color: rgb(0, 0, 0);
+  pointer-events: all;
+  text-align: center;
+  transform: rotate(45deg);
+}
+
+.process_icon_outer_wrapper {
+  background: #002d58;
+  width: 42px;
+  height: 42px;
+  margin: 0 auto;
+  position: absolute;
+  border-radius: 8px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  text-align: center;
+}
+
+.process_icon {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  height: 30px;
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.process_wrapper:hover {
+  cursor: pointer;
+}
+
+.process_wrapper_selected {
+  padding: 1px;
+  background: #002d58;
+}
+
+.process_icon_outer_wrapper_selected {
+  background: #e6f1fc;
+}
+
+.nodeToolbar {
+  display: flex;
+  flex-direction: row;
+  padding: 4px;
+  justify-content: flex-end;
+  align-items: center;
+  border-radius: 8px;
+  background: #2e2f32;
+  /* Elevation/Elevation 300 */
+  box-shadow:
+    0px -1px 4px 0px rgba(0, 0, 0, 0.1),
+    0px 5px 10px 3px rgba(0, 0, 0, 0.15);
+}
+
+.nodeToolbarBtnViewDetail {
+  background: #2e2f32;
+  height: 35px;
+  width: 35px;
+  text-align: center;
+  padding-top: 8px;
+}

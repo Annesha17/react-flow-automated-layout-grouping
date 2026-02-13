@@ -9,6 +9,7 @@ import RemoveFlowLayout from "./03-Remove/RemoveExample";
 import SelectFlowLayout from "./04-Select/SelectExample";
 import CustomControlsExample from "./05-Custom-Controls/CustomControlsExample";
 import ParentSwitchExample from "./06-Parent-Switch/ParentSwitchExample";
+import GroupExpandCollapse from "./GroupExpandCollapse/graphLayoutContainer";
 
 // Example type definition
 type Example = {
@@ -20,6 +21,12 @@ type Example = {
 
 // Define available examples
 const examples: Example[] = [
+  {
+    id: "01-group-expand-collapse",
+    name: "01 - Group Expand/Collapse",
+    description: "Demonstrates how LayoutProvider automatically organizes nested nodes with parent-child relationships while maintaining proper spacing and hierarchy.",
+    component: GroupExpandCollapse,
+  },
   {
     id: "01-basic",
     name: "01 - Basic layout",
